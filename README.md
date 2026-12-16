@@ -1,46 +1,43 @@
-# Anuj Dey
+<h1>
+  <picture>
+    <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/portfolio-hero-mobile.png">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/portfolio-hero.png">
+    <source media="(max-width: 600px)" srcset="assets/portfolio-hero-mobile.gif">
+    <img src="assets/portfolio-hero.gif" width="1120" alt="Anuj Dey. Android developer and software engineer. An illustrated Kotlin app loads posts from a REST API.">
+  </picture>
+</h1>
 
-**Android Developer · Software Development Engineer**
+I build native Android apps in Kotlin, with a focus on API integration and UI states. I also build and test web workflows end to end.
 
-I build native Android apps with Kotlin and work across the stack when a product needs it. I’m interested in how applications behave when APIs fail, connections drop, or users return to an unfinished task.
+[Android source code](https://github.com/anujdey/task) · [Live web demo](https://nukkadlabs-website.vercel.app/growth-audit) · [GitHub repositories](https://github.com/anujdey?tab=repositories)
 
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/android-motion-poster.png">
-  <img src="assets/android-motion.gif" width="1040" alt="From API to Android. A Retrofit request returns a JSON response that populates a list in a Kotlin app.">
-</picture>
+## Selected work
 
-## GitHub activity
+### Android Posts Client
 
-[<img src="assets/github-snapshot.png" width="540" alt="Public GitHub snapshot on 16 December 2026. 3 public repositories, 0 stars earned, and 0 followers. Browse repositories.">](https://github.com/anujdey?tab=repositories)
+A native Kotlin sample that fetches posts through Retrofit and renders them in a RecyclerView. It uses View Binding and gives users feedback when a request fails or returns an empty result.
+
+[Read the app code](https://github.com/anujdey/task) · [Inspect the Retrofit client](https://github.com/anujdey/task/tree/main/app/src/main/java/com/IncredimateLtd/incredimateltd/RetrofitClient)
+
+### NukkadLabs Growth Audit
+
+A six-step Next.js assessment that turns business inputs into readiness scores and recommendations. Scoring runs in the browser. Visitors can request a consultation separately. I also worked on the enquiry workflow and Playwright coverage.
+
+[![Preview of the live NukkadLabs Growth Audit](assets/growth-audit-preview.png)](https://nukkadlabs-website.vercel.app/growth-audit)
 
 ## Technical toolkit
 
 | Area | Tools |
 | --- | --- |
-| **Android** | <img src="assets/icons/kotlin.svg" width="25" alt="Kotlin icon"> <img src="assets/icons/android.svg" width="25" alt="Android icon"> <img src="assets/icons/gradle.svg" width="25" alt="Gradle icon"> <br>Kotlin, Android SDK, AndroidX, View Binding, RecyclerView, Gradle |
+| **Android** | <img src="assets/icons/kotlin.svg" width="26" alt="Kotlin icon"> <img src="assets/icons/android.svg" width="26" alt="Android icon"> <img src="assets/icons/gradle.svg" width="26" alt="Gradle icon"> <br>Kotlin, AndroidX, View Binding, RecyclerView, Gradle |
 | **Networking** | REST APIs, Retrofit, OkHttp |
-| **Web and testing** | <img src="assets/icons/typescript.svg" width="25" alt="TypeScript icon"> <img src="assets/icons/react.svg" width="25" alt="React icon"> <img src="assets/icons/nextjs.svg" width="25" alt="Next.js icon"> <img src="assets/icons/playwright.svg" width="25" alt="Playwright icon"> <img src="assets/icons/git.svg" width="25" alt="Git icon"> <br>TypeScript, React, Next.js, Playwright, Git |
-
-## Featured work
-
-### Android Posts Client
-
-A Kotlin sample that fetches posts from a REST API and displays them in a RecyclerView. It uses Retrofit and OkHttp for requests, View Binding for the UI, and handles empty responses and request failures.
-
-[Source code](https://github.com/anujdey/task) · [Networking code](https://github.com/anujdey/task/tree/main/app/src/main/java/com/IncredimateLtd/incredimateltd/RetrofitClient)
-
-### NukkadLabs Growth Audit
-
-A guided assessment that turns answers about a business into readiness scores and recommendations. The assessment scores answers in the browser and gives visitors a separate choice to request a consultation. I also worked on the surrounding enquiry workflows and Playwright coverage.
-
-[Try the Growth Audit](https://nukkadlabs-website.vercel.app/growth-audit) · [Visit NukkadLabs](https://nukkadlabs-website.vercel.app/)
-
-## NukkadLabs Insights
+| **Web and testing** | <img src="assets/icons/typescript.svg" width="26" alt="TypeScript icon"> <img src="assets/icons/react.svg" width="26" alt="React icon"> <img src="assets/icons/nextjs.svg" width="26" alt="Next.js icon"> <img src="assets/icons/playwright.svg" width="26" alt="Playwright icon"> <img src="assets/icons/git.svg" width="26" alt="Git icon"> <br>TypeScript, React, Next.js, Playwright, Git |
 
 <details>
-  <summary>Browse articles from the project</summary>
+  <summary>NukkadLabs articles and GitHub activity</summary>
 
 - [Infrastructure that scales with you](https://nukkadlabs-website.vercel.app/insights/infrastructure-that-scales)
 - [Growth is a system](https://nukkadlabs-website.vercel.app/insights/growth-is-a-system)
+- [Public contribution activity](https://github.com/anujdey?tab=overview)
 
 </details>
