@@ -39,7 +39,7 @@ A native Kotlin sample that fetches posts through Retrofit and OkHttp and render
 
 [Read the app code](https://github.com/anujdey/task) · [Inspect the Retrofit client](https://github.com/anujdey/task/tree/main/app/src/main/java/com/IncredimateLtd/incredimateltd/RetrofitClient)
 
-### NukkadLabs Growth Audit
+### Growth Audit Web App
 
 A six-step Next.js assessment that turns business inputs into readiness scores and recommendations. Scoring runs in the browser. Visitors can request a consultation separately. I also worked on the enquiry workflow and Playwright coverage.
 
