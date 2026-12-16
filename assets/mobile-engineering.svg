@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="166" viewBox="0 0 680 166" role="img" aria-labelledby="title description">
+  <title id="title">Kotlin Multiplatform</title>
+  <desc id="description">A diagram of shared Kotlin code connecting to Android and iOS.</desc>
+  <style>
+    svg {
+      --panel: #f5f8f8;
+      --rule: #d2dedf;
+      --grid: #dce7e7;
+      --surface: #fff;
+      --label: #1d2d36;
+      --secondary: #52646c;
+      --track: #9ab3b6;
+      --accent: #196d60;
+      --icon: #e5f3ef;
+      font-family: system-ui, sans-serif;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      svg {
+        --panel: #111921;
+        --rule: #2b3d46;
+        --grid: #22343d;
+        --surface: #18242c;
+        --label: #e9f3f4;
+        --secondary: #a6b9bf;
+        --track: #45656c;
+        --accent: #8bdfc6;
+        --icon: #223831;
+      }
+    }
+
+    .panel { fill: var(--panel); stroke: var(--rule); }
+    .grid { fill: url(#grid); }
+    .node { fill: var(--surface); stroke: var(--rule); }
+    .label { fill: var(--label); font-weight: 650; }
+    .secondary { fill: var(--secondary); }
+    .icon-background { fill: var(--icon); }
+    .icon { fill: none; stroke: var(--accent); stroke-width: 1.7; stroke-linejoin: round; stroke-linecap: round; }
+    .track { fill: none; stroke: var(--track); stroke-width: 1.5; }
+    .terminal { fill: var(--surface); stroke: var(--track); stroke-width: 1.5; }
+    .signal { fill: none; stroke: var(--accent); stroke-width: 3; stroke-linecap: round; stroke-dasharray: 12 112; opacity: 0; }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .signal { animation: transmit 2s ease-in-out 2; }
+      .signal-bottom { animation-delay: 0.28s; }
+    }
+
+    #still:target ~ .signal { animation: none; }
+
+    @keyframes transmit {
+      0% { opacity: 0; stroke-dashoffset: 12; }
+      12%, 84% { opacity: 1; }
+      100% { opacity: 0; stroke-dashoffset: -100; }
+    }
+  </style>
+
+  <defs id="still">
+    <pattern id="grid" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r=".8" fill="var(--grid)"/>
+    </pattern>
+    <path id="android-route" pathLength="100" d="M264 83h82c32 0 39-39 71-39h59"/>
+    <path id="ios-route" pathLength="100" d="M264 83h82c32 0 39 39 71 39h59"/>
+  </defs>
+
+  <rect class="panel" x=".5" y=".5" width="679" height="165" rx="14"/>
+  <rect class="grid" x="10" y="10" width="660" height="146" rx="7"/>
+
+  <use href="#android-route" class="track"/>
+  <use href="#ios-route" class="track"/>
+  <use href="#android-route" class="signal"/>
+  <use href="#ios-route" class="signal signal-bottom"/>
+
+  <rect class="node" x="25.5" y="48.5" width="238" height="69" rx="10"/>
+  <rect class="icon-background" x="39" y="64" width="38" height="38" rx="8"/>
+  <path class="icon" d="m58 74-10 5 10 5 10-5-10-5Zm-10 10 10 5 10-5m-20 5 10 5 10-5"/>
+  <text class="label" x="90" y="79" font-size="21">Shared Kotlin</text>
+  <text class="secondary" x="90" y="99" font-size="14">Kotlin Multiplatform</text>
+
+  <rect class="node" x="476.5" y="17.5" width="178" height="53" rx="10"/>
+  <rect class="icon-background" x="489" y="27" width="34" height="34" rx="7"/>
+  <path class="icon" d="M497 48h18v-2a9 9 0 0 0-18 0v2Zm3-14 3 4m9-4-3 4m-6 6h.1m5.9 0h.1"/>
+  <text class="label" x="536" y="51" font-size="21">Android</text>
+
+  <rect class="node" x="476.5" y="95.5" width="178" height="53" rx="10"/>
+  <rect class="icon-background" x="489" y="105" width="34" height="34" rx="7"/>
+  <rect class="icon" x="500" y="112" width="12" height="20" rx="3"/>
+  <path class="icon" d="M504 115h4m-4 14h4"/>
+  <text class="label" x="536" y="129" font-size="21">iOS</text>
+
+  <circle class="terminal" cx="264" cy="83" r="3"/>
+  <circle class="terminal" cx="476" cy="44" r="3"/>
+  <circle class="terminal" cx="476" cy="122" r="3"/>
+</svg>

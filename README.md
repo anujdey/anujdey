@@ -1,13 +1,11 @@
-<h1>
-  <picture>
-    <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/portfolio-hero-mobile.png">
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/portfolio-hero.png">
-    <source media="(max-width: 600px)" srcset="assets/portfolio-hero-mobile.gif">
-    <img src="assets/portfolio-hero.gif" width="1120" alt="Anuj Dey. Android developer and software engineer. An illustrated Kotlin app loads posts from a REST API.">
-  </picture>
-</h1>
+# Anuj Dey
 
 **Android Developer · Software Engineer**
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/mobile-engineering.svg#still">
+  <img src="assets/mobile-engineering.svg" alt="Kotlin Multiplatform diagram showing shared Kotlin code branching to Android and iOS">
+</picture>
 
 I build native Android apps with Kotlin and REST APIs. I focus on the states users encounter while data loads, when it’s missing, and when a request fails. I also build TypeScript web workflows and test them with Playwright.
 
