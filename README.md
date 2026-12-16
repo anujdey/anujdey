@@ -7,15 +7,31 @@
   </picture>
 </h1>
 
-I build native Android apps in Kotlin, with a focus on API integration and UI states. I also build and test web workflows end to end.
+**Android Developer · Software Engineer**
 
-[Android source code](https://github.com/anujdey/task) · [Live web demo](https://nukkadlabs-website.vercel.app/growth-audit) · [GitHub repositories](https://github.com/anujdey?tab=repositories)
+I build native Android apps with Kotlin and REST APIs. I focus on the states users encounter while data loads, when it’s missing, and when a request fails. I also build TypeScript web workflows and test them with Playwright.
+
+[Explore the Android code](https://github.com/anujdey/task) · [Try the live web demo](https://nukkadlabs-website.vercel.app/growth-audit)
+
+## Tech stack
+
+**Android development**
+
+![Kotlin](assets/icons/kotlin.svg) ![Android](assets/icons/android.svg) ![Gradle](assets/icons/gradle.svg)
+
+**API integration**
+
+![Retrofit](assets/icons/retrofit.svg) ![OkHttp](assets/icons/okhttp.svg) ![REST APIs](assets/icons/rest.svg)
+
+**Web and developer tools**
+
+![TypeScript](assets/icons/typescript.svg) ![React](assets/icons/react.svg) ![Next.js](assets/icons/nextjs.svg) ![Playwright](assets/icons/playwright.svg) ![Git](assets/icons/git.svg)
 
 ## Selected work
 
 ### Android Posts Client
 
-A native Kotlin sample that fetches posts through Retrofit and renders them in a RecyclerView. It uses View Binding and gives users feedback when a request fails or returns an empty result.
+A native Kotlin sample that fetches posts through Retrofit and OkHttp and renders them in a RecyclerView. The API service and response model are separate from list rendering. View Binding connects the XML layout to the activity, which provides loading, empty, and error feedback.
 
 [Read the app code](https://github.com/anujdey/task) · [Inspect the Retrofit client](https://github.com/anujdey/task/tree/main/app/src/main/java/com/IncredimateLtd/incredimateltd/RetrofitClient)
 
@@ -25,19 +41,12 @@ A six-step Next.js assessment that turns business inputs into readiness scores a
 
 [![Preview of the live NukkadLabs Growth Audit](assets/growth-audit-preview.png)](https://nukkadlabs-website.vercel.app/growth-audit)
 
-## Technical toolkit
-
-| Area | Tools |
-| --- | --- |
-| **Android** | <img src="assets/icons/kotlin.svg" width="26" alt="Kotlin icon"> <img src="assets/icons/android.svg" width="26" alt="Android icon"> <img src="assets/icons/gradle.svg" width="26" alt="Gradle icon"> <br>Kotlin, AndroidX, View Binding, RecyclerView, Gradle |
-| **Networking** | REST APIs, Retrofit, OkHttp |
-| **Web and testing** | <img src="assets/icons/typescript.svg" width="26" alt="TypeScript icon"> <img src="assets/icons/react.svg" width="26" alt="React icon"> <img src="assets/icons/nextjs.svg" width="26" alt="Next.js icon"> <img src="assets/icons/playwright.svg" width="26" alt="Playwright icon"> <img src="assets/icons/git.svg" width="26" alt="Git icon"> <br>TypeScript, React, Next.js, Playwright, Git |
-
 <details>
-  <summary>NukkadLabs articles and GitHub activity</summary>
+  <summary>NukkadLabs articles</summary>
 
 - [Infrastructure that scales with you](https://nukkadlabs-website.vercel.app/insights/infrastructure-that-scales)
 - [Growth is a system](https://nukkadlabs-website.vercel.app/insights/growth-is-a-system)
-- [Public contribution activity](https://github.com/anujdey?tab=overview)
 
 </details>
+
+[Browse GitHub repositories](https://github.com/anujdey?tab=repositories)

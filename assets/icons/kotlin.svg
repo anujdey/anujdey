@@ -1,4 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="33" viewBox="0 0 100 33" role="img" aria-label="Kotlin">
+  <title>Kotlin</title>
+  <style>
+    .tile { fill: #f6f3fc; stroke: #dbd2ee; }
+    .label { fill: #261c3b; }
+    .network { stroke: #6546c0; }
+    @media (prefers-color-scheme: dark) {
+      .tile { fill: #211b31; stroke: #4b3d68; }
+      .label { fill: #f3effc; }
+      .network { stroke: #c3b0fd; }
+    }
+  </style>
+  <rect class="tile" x=".5" y=".5" width="99" height="32" rx="7"/>
+  <svg x="8" y="7" width="19" height="19" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
   <defs>
     <linearGradient id="a" x1="500.003" x2="-.097" y1="579.106" y2="1079.206" gradientTransform="translate(15.534 -96.774) scale(.1939)" gradientUnits="userSpaceOnUse">
       <stop offset=".003" stop-color="#e44857"/>
@@ -7,4 +20,6 @@
     </linearGradient>
   </defs>
   <path fill="url(#a)" d="M112.484 112.484H15.516V15.516h96.968L64 64Zm0 0"/>
+</svg>
+  <text class="label" x="33" y="21" font-family="system-ui, sans-serif" font-size="11.5" font-weight="650">Kotlin</text>
 </svg>
